@@ -282,6 +282,10 @@ footer.site a:hover { color: var(--accent); }
 .talk-form { width: 100%; max-width: 46rem; height: 1900px; border: 0; border-radius: 4px; background: var(--surface); }
 @media (max-width: 560px) { .talk-form { height: 2500px; } .talk .btn { gap: 1rem; } }
 
-/* Language switch (Türkçe / English) */
-nav a.lang-switch { color: var(--ink); border: 1px solid var(--rule); border-radius: 999px; padding: 0.12rem 0.7rem; }
-nav a.lang-switch:hover, nav a.lang-switch:focus-visible { border-color: var(--ink); }
+/* Language switch: British and Turkish flags */
+.lang-switch { display: inline-flex; align-items: center; gap: 0.45rem; }
+nav .lang-switch a.flag { display: inline-flex; line-height: 0; padding: 2px; border-radius: 4px; opacity: 0.55; transition: opacity 0.2s; }
+nav .lang-switch a.flag img { width: 24px; height: 16px; border-radius: 2px; box-shadow: 0 0 0 1px var(--rule); }
+nav .lang-switch a.flag:hover, nav .lang-switch a.flag:focus-visible, nav .lang-switch a.flag[aria-current="true"] { opacity: 1; }
+nav .lang-switch a.flag[aria-current="true"] { box-shadow: 0 0 0 1.5px var(--ink); }
+nav .lang-switch a.flag[aria-current="true"]::after { display: none; }
