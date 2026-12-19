@@ -42,7 +42,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .brand { display: flex; align-items: center; gap: 0.8rem; text-decoration: none; color: var(--ink); }
 .brand .mono { font-family: var(--font-display); font-size: 2.6rem; line-height: 1; letter-spacing: -0.04em; }
 .brand .mono i { font-style: normal; color: var(--accent); }
-.brand .full { font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; line-height: 1.45; font-weight: 500; }
+.brand .full { font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; line-height: 1.45; font-weight: 500; }
 nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.8rem; }
 nav a { position: relative; text-decoration: none; color: var(--muted); font-size: 0.98rem; font-weight: 500; }
 nav a:hover, nav a[aria-current="page"] { color: var(--ink); }
@@ -55,7 +55,7 @@ h1 em, h2 em { color: var(--accent); }
 h2 { font-size: clamp(2rem, 1.4rem + 2.2vw, 3rem); }
 h3 { font-size: 1.55rem; line-height: 1.15; }
 p { margin: 0; max-width: var(--measure); }
-.eyebrow, .label { font-size: 0.76rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; color: var(--ink); }
+.eyebrow, .label { font-size: 0.9rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 500; color: var(--ink); }
 .eyebrow::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); margin-right: 0.8rem; vertical-align: 0.1em; }
 .label { color: var(--muted); }
 .lede { font-size: 1.15rem; color: var(--ink); }
@@ -79,8 +79,8 @@ section { display: grid; gap: 1.2rem; min-width: 0; scroll-margin-top: 1rem; }
 .arch img { display: block; width: 100%; aspect-ratio: 4 / 4.4; object-fit: cover; border-radius: 999px 999px 4px 4px; }
 .badge { position: absolute; left: -2.2rem; bottom: 2.5rem; width: 9.5rem; height: 9.5rem; border-radius: 50%; background: var(--sage); border: 4px solid var(--bg); display: grid; place-content: center; text-align: center; font-family: var(--font-display); font-size: 1.15rem; line-height: 1.2; color: var(--ink); transform: rotate(-8deg); }
 .badge em { font-style: italic; }
-.arch figcaption { margin-top: 0.7rem; font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
-.based { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-top: -3rem; }
+.arch figcaption { margin-top: 0.7rem; font-size: 0.82rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.based { font-size: 0.82rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-top: -3rem; }
 
 /* About */
 .about { display: grid; grid-template-columns: 20rem 1fr; gap: 2rem 4rem; align-items: start; }
@@ -97,7 +97,7 @@ section { display: grid; gap: 1.2rem; min-width: 0; scroll-margin-top: 1rem; }
 .triangle { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; counter-reset: side; }
 .triangle li { counter-increment: side; background: var(--surface); border: 1px solid var(--rule); border-radius: 160px 160px 4px 4px; padding: 3rem 1.6rem 1.8rem; display: grid; gap: 0.5rem; text-align: center; justify-items: center; }
 .triangle strong { font-family: var(--font-display); font-weight: 400; font-size: 2rem; line-height: 1.1; }
-.triangle strong::before { content: "0" counter(side); display: block; font-family: var(--font-body); font-size: 0.7rem; letter-spacing: 0.18em; color: var(--accent); margin-bottom: 0.6rem; }
+.triangle strong::before { content: "0" counter(side); display: block; font-family: var(--font-body); font-size: 0.85rem; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 0.6rem; }
 .triangle span { color: var(--muted); font-size: 0.95rem; }
 
 /* Now */
@@ -111,14 +111,14 @@ section { display: grid; gap: 1.2rem; min-width: 0; scroll-margin-top: 1rem; }
 .work a, .work .item { display: grid; grid-template-columns: 9rem 1fr auto; gap: 0.3rem 2rem; padding-block: 1.5rem; text-decoration: none; color: var(--ink); align-items: baseline; }
 .work a::after { content: "↗"; color: var(--muted); }
 .work a:hover h3 { color: var(--accent); }
-.work .yr { color: var(--muted); font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.work .yr { color: var(--muted); font-size: 0.88rem; letter-spacing: 0.06em; text-transform: uppercase; }
 .work .text { display: grid; gap: 0.3rem; min-width: 0; }
 .work p { color: var(--muted); font-size: 1rem; }
 
 /* Quote */
 blockquote { margin: 0; font-family: var(--font-display); font-size: clamp(1.8rem, 1.3rem + 1.8vw, 2.8rem); line-height: 1.2; max-width: 30ch; }
 blockquote::before { content: "\201C"; display: block; color: var(--accent); font-size: 4rem; line-height: 0.6; margin-bottom: 0.4rem; }
-blockquote footer { font-family: var(--font-body); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-top: 1rem; }
+blockquote footer { font-family: var(--font-body); font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-top: 1rem; }
 .quote-band { text-align: left; padding-block: 1rem; }
 
 /* Contact */
@@ -143,7 +143,7 @@ button.copy { font: inherit; font-size: 0.8rem; background: transparent; color: 
 .case-wide .meta { display: flex; flex-wrap: wrap; gap: 0.3rem 1.4rem; font-size: 0.85rem; color: var(--muted); }
 .case-wide .meta .label, .case .meta .label { color: var(--accent); }
 .case-wide h2, .case h2 { font-size: clamp(1.9rem, 1.3rem + 2vw, 2.8rem); }
-.case h4, .case-wide h4 { font-family: var(--font-body); font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin: 0.8rem 0 -0.3rem; }
+.case h4, .case-wide h4 { font-family: var(--font-body); font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin: 0.8rem 0 -0.3rem; }
 .index-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; margin: 0; padding: 0; }
 .index-chips a { display: inline-block; font-size: 0.82rem; text-decoration: none; color: var(--ink); border: 1px solid var(--rule); border-radius: 999px; padding: 0.35rem 0.9rem; background: var(--surface); }
 .index-chips a:hover { border-color: var(--accent); color: var(--accent); }
@@ -167,7 +167,7 @@ figcaption { font-size: 0.9rem; color: var(--muted); max-width: var(--measure); 
 /* Publications */
 .pubs { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.4rem; }
 .pubs li { display: grid; grid-template-columns: 8rem 1fr; gap: 1.5rem; min-width: 0; border-top: 1px solid var(--rule); padding-top: 1rem; }
-.pubs .status { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); padding-top: 0.2rem; }
+.pubs .status { font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); padding-top: 0.2rem; }
 .pubs .cite { min-width: 0; overflow-wrap: anywhere; }
 .pubs .note { display: block; color: var(--muted); font-size: 0.92rem; margin-top: 0.3rem; }
 
@@ -296,3 +296,13 @@ nav li.lang { position: relative; padding-left: 1.4rem; border-left: 1px solid v
 .lang-list a[aria-current="true"]::after { content: "✓"; position: static; width: auto; height: auto; margin: 0 0 0 auto; background: none; border-radius: 0; color: var(--accent); }
 .lang-list img { display: block; width: 22px; height: 15px; border-radius: 2px; box-shadow: 0 0 0 1px var(--rule); }
 @media (max-width: 560px) { nav li.lang { padding-left: 0.95rem; } .lang-list { right: auto; left: 0; } }
+
+/* The Same Tuesday box wears that project's own look: dark blue, yellow, Inter and the half sun. */
+.st-panel { background: #1E1A4F; color: #F8F9FF; font-family: Inter, var(--font-body); --accent: #FFD45C; --ink: #F8F9FF; --muted: #C9C6EE; }
+.st-panel h2, .st-panel h3 { font-family: Inter, var(--font-body); font-weight: 800; letter-spacing: -0.04em; }
+.st-sun { width: 0.5em; height: 0.25em; margin-left: 0.05em; fill: #FFD45C; overflow: visible; }
+.st-panel .st-tagline { font-family: Inter, var(--font-body); font-style: normal; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(1.2rem, 1rem + 0.8vw, 1.55rem); margin-top: -0.3rem; }
+.st-panel .st-signup { background: #F8F9FF; color: #1E1A4F; --ink: #1E1A4F; --muted: #4A4780; --accent: #1E1A4F; }
+.st-panel .st-signup h3 { letter-spacing: -0.03em; }
+.st-panel .btn { background: #1E1A4F; color: #F8F9FF; border-radius: 6px; font-weight: 700; font-size: 0.95rem; }
+@media (max-width: 560px) { .arch .badge { bottom: 5rem; } }
