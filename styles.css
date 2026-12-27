@@ -316,4 +316,6 @@ nav li.lang { position: relative; padding-left: 1.4rem; border-left: 1px solid v
 .voices li { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 1.8rem; }
 .voices blockquote { font-family: var(--font-body); font-size: 1.05rem; line-height: 1.6; max-width: none; }
 .voices blockquote::before { font-family: var(--font-display); }
+.voices blockquote p + p { margin-top: 0.9rem; }
+.voices li:only-child { max-width: 52rem; }
 @media (max-width: 60rem) { .mentor { grid-template-columns: 1fr; } }
