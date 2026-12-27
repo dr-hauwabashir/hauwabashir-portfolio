@@ -306,3 +306,14 @@ nav li.lang { position: relative; padding-left: 1.4rem; border-left: 1px solid v
 .st-panel .st-signup h3 { letter-spacing: -0.03em; }
 .st-panel .btn { background: #1E1A4F; color: #F8F9FF; border-radius: 6px; font-weight: 700; font-size: 0.95rem; }
 @media (max-width: 560px) { .arch .badge { bottom: 5rem; } }
+
+/* Mentorship and reviews on the home page */
+.mentor { display: grid; grid-template-columns: 1fr 1.1fr; gap: 2rem 4rem; align-items: center; }
+.mentor figure img { aspect-ratio: 4 / 3; object-fit: cover; }
+.mentor .copy { display: grid; gap: 1.1rem; min-width: 0; }
+.voices[hidden] { display: none; }
+.voices ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
+.voices li { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 1.8rem; }
+.voices blockquote { font-family: var(--font-body); font-size: 1.05rem; line-height: 1.6; max-width: none; }
+.voices blockquote::before { font-family: var(--font-display); }
+@media (max-width: 60rem) { .mentor { grid-template-columns: 1fr; } }
